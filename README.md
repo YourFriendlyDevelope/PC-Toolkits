@@ -38,6 +38,7 @@ A simple system information viewer with a modern dark-themed GUI.
 
 ## Contact me
 Discord: nathanvxc
+
 Email: nroos612@gmail.com
 
 ---
